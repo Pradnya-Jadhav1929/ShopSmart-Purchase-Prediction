@@ -14,6 +14,6 @@ The project includes:
 - Decision Tree Classification
 - Decision Tree Pruning to reduce overfitting
 - Model Evaluation using Precision, Recall and F1-score
-- 
+  
 Evaluation Benchmark:
 Achieve an F1-score of 0.55 or higher.
